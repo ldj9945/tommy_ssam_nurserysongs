@@ -4,7 +4,7 @@
 
 const BOOKS = [
   { title: "I Just Ate My Friend", author: "Heidi McKinnon", desc: "친구를 잡아먹어버린(?) 귀여운 괴물이 새 친구를 찾아나서는 유머러스한 그림책. 반복 문장 구조.", url: "https://www.youtube.com/watch?v=VYmR2L1QImo", cover: "https://covers.openlibrary.org/b/id/8581437-L.jpg" },
-  { title: "Five Little Monkeys Jumping on the Bed", author: "Eileen Christelow", desc: "클래식 카운팅 동요책. 리듬감 있는 반복 문장으로 시작하기 좋음.", url: "https://www.youtube.com/watch?v=Xk6MP5sSsKo", cover: "https://covers.openlibrary.org/b/id/5547929-L.jpg" },
+  { title: "Five Little Monkeys Jumping on the Bed", author: "Eileen Christelow", desc: "클래식 카운팅 동요책. 리듬감 있는 반복 문장으로 시작하기 좋음.", url: "https://www.youtube.com/watch?v=Xk6MP5sSsKo", cover: "covers/five-little-monkeys.webp" },
   { title: "Can I Play Too?", author: "Mo Willems (Elephant & Piggie)", desc: "제럴드와 피기, 뱀 친구의 놀이 이야기. 쉬운 대화체 문장.", url: "https://www.youtube.com/watch?v=8vbr81Vf9Hc", cover: "https://covers.openlibrary.org/b/id/6389433-L.jpg" },
   { title: "A Cat and a Dog", author: "Claire Masurel", desc: "사이 나쁜 고양이와 개가 서로 도와주며 친구가 되는 이야기. 초간단 문장.", url: "https://www.youtube.com/watch?v=CAqqe7tPyZI", cover: "https://covers.openlibrary.org/b/id/6743129-L.jpg" },
   { title: "Good Night, Gorilla", author: "Peggy Rathmann", desc: "거의 무자언에 가까운 클래식 베드타임 스토리. 반복 프레이즈 \"Good night, ___\".", url: "https://www.youtube.com/watch?v=xJR8dVTYWK0", cover: "https://covers.openlibrary.org/b/id/10959581-L.jpg" },
