@@ -41,4 +41,8 @@ const BOOKS = [
   { title: "One of These Is Not Like the Others", author: "Barney Saltzberg", desc: "다름을 인정하고 축하하는 컨셉북.", url: "https://www.youtube.com/watch?v=T21Aqpe4iLM", cover: "https://covers.openlibrary.org/b/id/9323471-L.jpg" },
   { title: "Big, Bigger, Biggest", author: "SAMi", desc: "big-bigger-biggest, tall-taller-tallest 등 비교급·최상급 형용사를 플랩으로 배우는 컨셉북.", url: "https://www.youtube.com/watch?v=2PWxyJ72YGg", cover: "covers/big-bigger-biggest.jpg" },
   { title: "Yes Day!", author: "Amy Krouse Rosenthal / Tom Lichtenheld", desc: "뭐든지 \"Yes\"라고 답해주는 특별한 하루를 그린 이야기.", url: "https://www.youtube.com/watch?v=ee8dj8CYcUo", cover: "https://covers.openlibrary.org/b/id/10568385-L.jpg" },
+  { title: "It's Christmas, David!", author: "David Shannon", desc: "크리스마스를 기다리며 장난을 치다 혼나기 바쁜 개구쟁이 데이빗 이야기. \"No, David!\" 시리즈.", url: "https://www.youtube.com/watch?v=77ikur8T6uA", cover: "https://covers.openlibrary.org/b/isbn/9780545143110-L.jpg" },
+  { title: "We're Going on a Bear Hunt", author: "Michael Rosen / Helen Oxenbury", desc: "가족이 풀밭·강·진흙·숲을 지나 곰을 찾아가는 의성어와 반복 구조가 가득한 클래식. 동작을 따라 하며 읽기 좋음.", url: "https://www.youtube.com/watch?v=0wqsYf7WsEU", cover: "https://covers.openlibrary.org/b/id/433694-L.jpg" },
+  { title: "My Dad", author: "Anthony Browne", desc: "아이의 눈에 비친 멋진 아빠를 비유 표현으로 소개하는 따뜻한 그림책.", url: "https://www.youtube.com/watch?v=yObCvaoTVDY", cover: "https://covers.openlibrary.org/b/id/224009-L.jpg" },
+  { title: "Where's Spot?", author: "Eric Hill", desc: "강아지 스팟을 찾아 플랩을 들춰보며 동물과 장소 단어를 익히는 클래식 플랩북.", url: "https://www.youtube.com/watch?v=sHMtxIIxPgU", cover: "https://covers.openlibrary.org/b/id/104640-L.jpg" },
 ];
