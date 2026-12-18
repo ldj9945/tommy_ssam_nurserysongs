@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>토미쌤 잉글리시 | 영어 동요 음원 듣기</title>
+<meta name="description" content="영상 없이 소리만 들을 수 있는 영어 동요 플레이리스트. 주차별로 반복 재생할 수 있어요.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge">토미쌤 잉글리시</span>
+        <h1>영어 동요 음원 듣기<br>영상 없이 소리만</h1>
+        <p class="tagline">주차별 플레이리스트를 골라 반복해서 들려주세요</p>
+        <div class="nav-links">
+          <a class="nav-link" href="../">🎵 영어 동요 100 리스트 보기 →</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="tip-box">
+      <div class="tip-title">사용 방법</div>
+      <ul>
+        <li>곡을 누르면 바로 재생되고, 끝나면 목록의 다음 곡이 이어서 재생돼요.</li>
+        <li>플레이어 아래에서 반복 방식을 고를 수 있어요: 순서대로 / 전체 반복 / 한 곡 반복 / 셔플.</li>
+      </ul>
+    </section>
+
+    <div id="week-tabs" class="category-tabs week-tabs"></div>
+
+    <section class="player-card" aria-label="음원 플레이어">
+      <div class="pl-now">
+        <span id="pl-week" class="pl-week"></span>
+        <div id="pl-title" class="pl-title"></div>
+      </div>
+
+      <input id="pl-seek" class="pl-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="재생 위치">
+      <div class="pl-times"><span id="pl-cur">0:00</span><span id="pl-dur">0:00</span></div>
+
+      <div class="pl-controls">
+        <button id="pl-prev" class="pl-btn" type="button" aria-label="이전 곡">
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M6 6h2v12H6zM20 6v12L9.5 12z" fill="currentColor"/></svg>
+        </button>
+        <button id="pl-play" class="pl-btn pl-play" type="button" aria-label="재생">
+          <span id="pl-play-icon"></span>
+        </button>
+        <button id="pl-next" class="pl-btn" type="button" aria-label="다음 곡">
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M16 6h2v12h-2zM4 6v12l10.5-6z" fill="currentColor"/></svg>
+        </button>
+      </div>
+
+      <div id="pl-modes" class="pl-modes" role="group" aria-label="반복 방식"></div>
+    </section>
+
+    <div class="pl-list-head">
+      <span id="list-title" class="pl-list-title"></span>
+      <button id="play-all" class="pl-playall" type="button">▶ 전체 재생</button>
+    </div>
+    <ol id="track-list" class="track-list"></ol>
+
+    <p id="pl-error" class="pl-error" hidden>음원을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.</p>
+
+    <audio id="audio" preload="metadata"></audio>
+  </main>
+
+  <footer class="site-footer">
+    <p>토미쌤 잉글리시 &middot; 영어 동요 음원 듣기</p>
+    <p class="footer-note">음원의 저작권은 각 원작 채널·제작사(Super Simple Songs, Badanamu 등)에 있습니다.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

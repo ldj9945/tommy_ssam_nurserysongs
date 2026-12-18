@@ -497,3 +497,207 @@ body {
   .brand h1 { font-size: 22px; }
   .site-header { padding: 36px 16px 30px; }
 }
+
+/* 헤더 링크 묶음 */
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* 음원 듣기 플레이어 (listen/) */
+.week-tabs {
+  margin-bottom: 16px;
+}
+
+.player-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px 20px 18px;
+  margin-bottom: 24px;
+}
+
+.pl-week {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--blue-500);
+}
+
+.pl-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
+  margin: 2px 0 14px;
+}
+
+.pl-seek {
+  width: 100%;
+  accent-color: var(--blue-700);
+  margin: 0;
+}
+
+.pl-times {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin-top: 2px;
+}
+
+.pl-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin: 14px 0 16px;
+}
+
+.pl-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  background: #fff;
+  color: var(--blue-700);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.pl-btn:hover {
+  background: var(--blue-100);
+}
+
+.pl-play {
+  width: 68px;
+  height: 68px;
+  background: var(--blue-700);
+  border-color: var(--blue-700);
+  color: #fff;
+}
+
+.pl-play:hover {
+  background: var(--blue-900);
+}
+
+.pl-modes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pl-list-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.pl-list-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.pl-playall {
+  border: none;
+  background: var(--blue-700);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.pl-playall:hover {
+  background: var(--blue-900);
+}
+
+.track-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.track-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.track-item:hover {
+  border-color: var(--blue-500);
+}
+
+.track-item.current {
+  background: var(--blue-50);
+  border-color: var(--blue-500);
+}
+
+.track-num {
+  width: 24px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--ink-soft);
+  flex-shrink: 0;
+}
+
+.track-item.current .track-num {
+  color: var(--blue-700);
+}
+
+.track-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.track-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.track-desc {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+}
+
+.track-time {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  flex-shrink: 0;
+}
+
+.pl-error {
+  color: #b42318;
+  font-size: 13.5px;
+  margin-top: 12px;
+}
+
+.footer-note {
+  font-size: 12px;
+  margin-top: 4px;
+}
