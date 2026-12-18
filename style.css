@@ -701,3 +701,59 @@ body {
   font-size: 12px;
   margin-top: 4px;
 }
+
+/* 폴더 상단 "음원만 듣기" 안내 링크 (메인 페이지) */
+.audio-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  padding: 14px 18px;
+  background: var(--blue-50);
+  border: 1.5px solid var(--blue-100);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.audio-banner:hover {
+  background: var(--blue-100);
+  border-color: var(--blue-500);
+}
+
+.audio-banner-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--blue-700);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.audio-banner-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.audio-banner-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--blue-900);
+}
+
+.audio-banner-sub {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+}
+
+.audio-banner-chevron {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--blue-500);
+}

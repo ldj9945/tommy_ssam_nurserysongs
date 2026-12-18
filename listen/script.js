@@ -296,6 +296,13 @@ if ("mediaSession" in navigator) {
 
 /* ---------- 시작 ---------- */
 
+// 주소 뒤의 #body / #family / #numbers / #colors 로 해당 주차를 바로 열기 (자동 재생은 하지 않음)
+const fromHash = byId(location.hash.slice(1));
+if (fromHash) {
+  viewId = fromHash.id;
+  playId = fromHash.id;
+}
+
 playIcon.innerHTML = ICON_PLAY;
 renderTabs();
 renderModes();
